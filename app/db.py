@@ -12,6 +12,7 @@ def get_connection(config=None):
         dbname=cfg["DB_NAME"],
         user=cfg["DB_USER"],
         password=cfg["DB_PASSWORD"],
+        sslmode=cfg.get("DB_SSLMODE", "require"),
         row_factory=dict_row,
     )
 
